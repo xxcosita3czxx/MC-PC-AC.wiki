@@ -28,7 +28,7 @@ The standalone executable file mc-pc-ac.py can now be found in the dist director
 
 `Note: You can use the --onefile option to create a single file executable, or you can omit it to create a directory containing all the necessary files`
 
-## Building mc-pc-ac.py with Nuitka
+## Building mc-pc-ac.py with Nuitka (UNSTABLE)
 Nuitka is a Python compiler that converts Python code into an executable standalone binary. The resulting binary is independent of the Python interpreter and can be run on systems without Python installed.
 
 - To convert the mc-pc-ac.py script with Nuitka, follow these steps:
