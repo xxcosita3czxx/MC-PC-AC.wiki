@@ -16,7 +16,8 @@ os
 platform
 mcpcacconfig
 colorama
-Usage
+
+# Usage
 
 ```lua
 Usage: script.py [OPTIONS]
