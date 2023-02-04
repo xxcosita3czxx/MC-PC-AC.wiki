@@ -1,7 +1,7 @@
 # Building
 This is page about building script for your own system, or enabling some things that i disabled
 
-## Building mc-pc-ac.py Script with PyInstaller
+## Building mc-pc-ac.py with PyInstaller
 
 In order to build mc-pc-ac.py script into a standalone executable, we can use the PyInstaller library. PyInstaller is a tool that converts Python scripts into standalone executables, under Windows, Linux, Mac OS X, FreeBSD, Solaris and AIX.
 
