@@ -1,6 +1,6 @@
 Welcome to the MC-PC-AC wiki!
 # About
-## mc-pc-ac (Minecraft PC Anti-Cheat)
+- mc-pc-ac (Minecraft PC Anti-Cheat)
 A script to check for suspicious files on your PC, specifically related to Minecraft cheating.
 
 # Features
