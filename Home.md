@@ -18,14 +18,19 @@ mcpcacconfig
 colorama
 Usage
 
-# Copy code
-@click.command()
-@click.option("--auto", is_flag=True, help="Automatically checks the whole system (Unstable, doesn't really work)")
-@click.option("--files", is_flag=True, help="Will check the whole system drive including .minecraft")
-@click.option("--deleted", is_flag=True, help="Checks the trash bin")
-@click.option("--minecraft", is_flag=True, help="Deeply check .minecraft folder for files made by cheats")
-@click.option("--reg", is_flag=True, help="Check in registry (WINDOWS ONLY)")
-@click.option("--logs", is_flag=True, help="Scans logs for any suspicious things")
+```lua
+Usage: script.py [OPTIONS]
+
+Options:
+  --auto        Automatically checks the whole system (Unstable, doesn't really work)
+  --files       Will check the whole system drive including .minecraft
+  --deleted     Checks the trash bin
+  --minecraft   Deeply check .minecraft folder for files made by cheats
+  --reg         Check in registry (WINDOWS ONLY)
+  --logs        Scans logs for any suspicious things
+  --help        Show this message and exit.
+```
+
 # Functionalities
 The script provides several functionalities:
 
