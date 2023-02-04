@@ -20,7 +20,7 @@ colorama
 # Usage
 
 ```lua
-Usage: script.py [OPTIONS]
+Usage: mc-pc-ac [OPTIONS]
 
 Options:
   --auto        Automatically checks the whole system (Unstable, doesn't really work)
