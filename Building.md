@@ -45,3 +45,33 @@ This will generate a standalone binary file with the same name as the original s
 
 Run the binary: You can now run the binary on the target system just like you would with any other executable. No Python interpreter is required on the target system.
 `Note: Nuitka is not compatible with all Python libraries, maybe it will not work, preffering using pyinstaller or included build script`
+
+# Enabling disabled functions
+Here i will say how to enable some unstable/not really working functions
+
+## option --auto
+This will enable the --auto, which i disabled cause it was broken
+
+To enable:
+
+- Just uncomment lines 113 and 114 (1)
+- and comment line 112 (2)
+```python
+        if sel == "Y" or sel == "y" or sel == "Yes" or sel == "yes":
+   2.  -->  print("UNSTABLE, USE 'mc-pc-ac --auto' instead")
+   1.  -->  # print("Start auto checking...")
+   1.  -->  # auto_chck()
+        elif sel == "N" or sel == "n" or sel == "No" or sell == "no":
+```
+Code should look like this:
+```python
+        if sel == "Y" or sel == "y" or sel == "Yes" or sel == "yes":
+            # print("UNSTABLE, USE 'mc-pc-ac --auto' instead")
+            print("Start auto checking...")
+            auto_chck()
+        elif sel == "N" or sel == "n" or sel == "No" or sell == "no":
+```
+
+It should be now enabled
+
+`Note: Option --auto could be ran, but it will do nothing, cause it needs *CHEAT* variable;`
