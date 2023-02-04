@@ -36,8 +36,13 @@ Options:
 The script provides several functionalities:
 
 auto: Automatically checks the whole system.
+
 files: Will check the whole system drive, including the .minecraft folder.
+
 deleted: Checks the trash bin for deleted files made by cheats.
+
 reg: Check the Windows registry (Windows only).
+
 logs: Scans logs for any suspicious activities.
+
 minecraft: Deeply check the .minecraft folder for files made by cheats.
