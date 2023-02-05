@@ -48,6 +48,32 @@ This will generate a standalone binary file with the same name as the original s
 Run the binary: You can now run the binary on the target system just like you would with any other executable. No Python interpreter is required on the target system.
 `Note: Nuitka is not compatible with all Python libraries, maybe it will not work, preffering using pyinstaller or included build script`
 
+## Fixing "Pip is not recognized as a batch file/program"
+
+`Thanks to Hyro for the ps1 script, this can happen only in windows systems`
+
+- Setup
+Python3_install_Run.bat 
+
+```lua
+$script = New-Object Net.WebClient
+$script | Get-Member
+$script.DownloadString("https://chocolatey.org/install.ps1")
+iwr https://chocolatey.org/install.ps1 -UseBasicParsing | iex
+
+choco upgrade chocolatey
+```
+
+- just edith path to the file and run as admin
+
+- if you get error message like "PowerShell doesn't run this script", use set-executionpolicy unrestricted command
+
+- to run
+
+```lua
+powershell.exe C:\<file-path>\Python3_install.ps1
+```
+
 # Enabling disabled functions
 Here i will say how to enable some unstable/not really working functions
 
