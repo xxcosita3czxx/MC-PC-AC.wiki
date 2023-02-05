@@ -66,7 +66,7 @@ choco upgrade chocolatey
 
 - just edith path to the file and run as admin
 
-- if you get error message like "PowerShell doesn't run this script", use set-executionpolicy unrestricted command
+- if you get error message like "PowerShell doesn't run this script", use `set-executionpolicy unrestricted` command
 
 - to run
 
