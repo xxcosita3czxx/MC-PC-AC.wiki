@@ -46,10 +46,3 @@ reg: Check the Windows registry (Windows only).
 logs: Scans logs for any suspicious activities.
 
 minecraft: Deeply check the .minecraft folder for files made by cheats.
-
-# Error codes
-
-## Error 000
-- This code means that code exited without error, this should not be acomplished as error
-## Error 001
-- Compatiility error, this error means that you have some kind of ohio device, or mac os
