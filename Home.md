@@ -35,8 +35,6 @@ Options:
 # Functionalities
 The script provides several functionalities:
 
-auto: Automatically checks the whole system.
-
 files: Will check the whole system drive, including the .minecraft folder.
 
 deleted: Checks the trash bin for deleted files made by cheats.
